@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DJ HOODDREAMZ BEATZ</title>
+  <style>
+    :root{
+      --bg:#000;
+      --card:#121212;
+      --accent:#ff1f1f;
+      --green:#00c853;
+      --text:#eee;
+      --muted:#999;
+    }
+    body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);}
+    header{padding:28px 18px;background:linear-gradient(90deg,#0b0b0b, #111);text-align:center}
+    header h1{margin:0;font-size:28px;letter-spacing:2px}
+    .container{max-width:1100px;margin:28px auto;padding:0 16px}
+    .intro{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+    .intro p{margin:0;flex:1 1 400px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:24px}
+    .card{background:var(--card);padding:14px;border-radius:10px;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    .card h3{margin:0 0 6px 0;font-size:18px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    audio{width:100%;margin-top:8px;border-radius:6px}
+    .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700;color:#fff}
+    .buy{background:var(--accent)}
+    .free{background:var(--green)}
+    footer{margin-top:40px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#111;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>DJ HOODDREAMZ BEATZ</h1>
+  <div style="margin-top:8px;color:var(--muted)">Beats for Purchase — WAV + MP3 | Free Downloads Available</div>
+</header>
+
+<div class="container">
+  <div class="intro">
+    <p>Welcome — buy beats instantly with debit/credit card. Each paid beat has a Stripe payment link (paste your link into the markup). After purchase, buyers are sent to a download page (see instructions) containing WAV + MP3 files. There are 25 paid beats and 5 free beats below.</p>
+    <div style="text-align:right">
+      <div class="badge">Total Paid Beats: 25</div><br><br>
+      <div class="badge">Free Beats: 5</div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:26px;color:var(--muted)">Paid Beats</h2>
+  <div class="grid">
+
+    <!-- Paid beats 01 - 25 -->
+    <!-- For each paid beat: WAV will be delivered after payment (Stripe link placeholder). Free MP3 preview is available for immediate download. -->
+    <!-- Replace STRIPE_LINK_BEAT01 with your Stripe Payment Link URL for beat01; upload beat01.mp3 and beat01.wav to beats/ -->
+    
+    <!-- Beat 01 -->
+    <div class="card">
+      <h3>Beat 01 — Night Runner</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat01.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT01" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat01.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 02 -->
+    <div class="card">
+      <h3>Beat 02 — Late Night Flex</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat02.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT02" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat02.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 03 -->
+    <div class="card">
+      <h3>Beat 03 — 808 Dreams</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat03.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT03" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat03.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 04 -->
+    <div class="card">
+      <h3>Beat 04 — Hood Anthem</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat04.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT04" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat04.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 05 -->
+    <div class="card">
+      <h3>Beat 05 — Sky Walker</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat05.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT05" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat05.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 06 -->
+    <div class="card">
+      <h3>Beat 06 — Street Lights</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat06.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT06" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat06.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 07 -->
+    <div class="card">
+      <h3>Beat 07 — Ghost Ride</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat07.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT07" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat07.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 08 -->
+    <div class="card">
+      <h3>Beat 08 — Trap King</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat08.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT08" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat08.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 09 -->
+    <div class="card">
+      <h3>Beat 09 — Diamond Cut</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat09.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT09" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat09.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 10 -->
+    <div class="card">
+      <h3>Beat 10 — Cloud Ten</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat10.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT10" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat10.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 11 -->
+    <div class="card">
+      <h3>Beat 11 — Low Key</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat11.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT11" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat11.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 12 -->
+    <div class="card">
+      <h3>Beat 12 — Phantom Bass</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat12.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT12" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat12.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 13 -->
+    <div class="card">
+      <h3>Beat 13 — Diamond Flow</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat13.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT13" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat13.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 14 -->
+    <div class="card">
+      <h3>Beat 14 — Midnight Run</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat14.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT14" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat14.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 15 -->
+    <div class="card">
+      <h3>Beat 15 — Red Line</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat15.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT15" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat15.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 16 -->
+    <div class="card">
+      <h3>Beat 16 — Cold Case</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat16.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT16" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat16.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 17 -->
+    <div class="card">
+      <h3>Beat 17 — Hustle Mode</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat17.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT17" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat17.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 18 -->
+    <div class="card">
+      <h3>Beat 18 — Alley Echoes</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat18.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT18" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat18.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 19 -->
+    <div class="card">
+      <h3>Beat 19 — Heavy Crown</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat19.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT19" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat19.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 20 -->
+    <div class="card">
+      <h3>Beat 20 — Skyline</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat20.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT20" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat20.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 21 -->
+    <div class="card">
+      <h3>Beat 21 — Night Vision</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat21.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT21" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat21.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 22 -->
+    <div class="card">
+      <h3>Beat 22 — Chrome Steps</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat22.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT22" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat22.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 23 -->
+    <div class="card">
+      <h3>Beat 23 — Gold Horizon</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat23.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT23" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat23.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 24 -->
+    <div class="card">
+      <h3>Beat 24 — Trap Palace</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat24.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT24" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat24.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+    <!-- Beat 25 -->
+    <div class="card">
+      <h3>Beat 25 — Final Hour</h3>
+      <div class="meta">Price: $29.99 • Format: WAV + MP3</div>
+      <audio controls src="beats/beat25.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT25" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+        <a class="btn free" href="beats/beat25.mp3" download>Free MP3 Preview</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2 style="margin-top:36px;color:var(--muted)">Free Beats (5)</h2>
+  <div class="grid" style="margin-bottom:30px">
+
+    <!-- Free Beat 26 -->
+    <div class="card">
+      <h3>Free Beat A — Chill Sample</h3>
+      <div class="meta">Free MP3 & WAV — No payment required</div>
+      <audio controls src="beats/beat26.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat26.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat26.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <!-- Free Beat 27 -->
+    <div class="card">
+      <h3>Free Beat B — Lo-Fi Vibes</h3>
+      <div class="meta">Free MP3 & WAV — No payment required</div>
+      <audio controls src="beats/beat27.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat27.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat27.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <!-- Free Beat 28 -->
+    <div class="card">
+      <h3>Free Beat C — Sunset</h3>
+      <div class="meta">Free MP3 & WAV — No payment required</div>
+      <audio controls src="beats/beat28.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat28.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat28.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <!-- Free Beat 29 -->
+    <div class="card">
+      <h3>Free Beat D — Night Cruise</h3>
+      <div class="meta">Free MP3 & WAV — No payment required</div>
+      <audio controls src="beats/beat29.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat29.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat29.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <!-- Free Beat 30 -->
+    <div class="card">
+      <h3>Free Beat E — Smooth Flow</h3>
+      <div class="meta">Free MP3 & WAV — No payment required</div>
+      <audio controls src="beats/beat30.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat30.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat30.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © <span id="year"></span> DJ HOODDREAMZ BEATZ — All Rights Reserved • Built with GitHub Pages
+    <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  </footer>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DJ HOODDREAMZ BEATZ</title>
+  <style>
+    :root{
+      --bg:#000; --card:#121212; --accent:#ff1f1f; --green:#00c853; --text:#eee; --muted:#999;
+    }
+    body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text)}
+    header{padding:28px 18px;background:linear-gradient(90deg,#0b0b0b,#111);text-align:center}
+    header h1{margin:0;font-size:28px;letter-spacing:2px}
+    .container{max-width:1100px;margin:28px auto;padding:0 16px}
+    .intro{display:flex;gap:20px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+    .intro p{margin:0;flex:1 1 400px;color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px;margin-top:24px}
+    .card{background:var(--card);padding:14px;border-radius:10px;text-align:left;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    .card h3{margin:0 0 6px 0;font-size:18px}
+    .meta{color:var(--muted);font-size:13px;margin-bottom:8px}
+    audio{width:100%;margin-top:8px;border-radius:6px}
+    .btn-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700;color:#fff}
+    .buy{background:var(--accent)}
+    .free{background:var(--green)}
+    footer{margin-top:40px;padding:18px;text-align:center;color:var(--muted);font-size:13px}
+    .small{font-size:12px;color:var(--muted);margin-top:8px}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>DJ HOODDREAMZ BEATZ</h1>
+  <div style="margin-top:6px;color:var(--muted)">25 Premium Beats • 5 Free Downloads • Pay with Debit/Credit (Stripe)</div>
+</header>
+
+<div class="container">
+  <div class="intro">
+    <p>Welcome — preview beats below. Buy any paid beat with debit/credit via the Stripe payment link. After payment buyers are redirected to a secure download page (the site owner must paste that Stripe success URL into the Stripe Payment Link settings).</p>
+    <div style="text-align:right">
+      <div style="background:#111;padding:8px;border-radius:8px;color:var(--muted)">Paid Beats: 25</div><br>
+      <div style="background:#111;padding:8px;border-radius:8px;color:var(--muted)">Free Beats: 5</div>
+    </div>
+  </div>
+
+  <h2 style="margin-top:26px;color:var(--muted)">Paid Beats</h2>
+  <div class="grid">
+
+    <!-- 25 Paid Beats. Replace STRIPE_LINK_HERE for each beat with your Stripe Payment Link.
+         IMPORTANT: In Stripe, set each Payment Link's Success URL to the matching download page listed in the mapping table. -->
+
+    <div class="card">
+      <h3>01 — Hood Anthem</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat01-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT01" target="_blank" rel="noopener">Buy WAV/MP3 — $29.99</a>
+      </div>
+      <div class="small">After purchase you will be redirected to your download page.</div>
+    </div>
+
+    <div class="card">
+      <h3>02 — Red Zone</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat02-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT02" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>03 — Trap God Mode</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat03-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT03" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>04 — Midnight Flex</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat04-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT04" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>05 — Dirty South Pressure</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat05-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT05" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>06 — Zone 6 Reapers</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat06-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT06" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>07 — City On Fire</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat07-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT07" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>08 — Bankroll Season</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat08-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT08" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>09 — Night Shift Hustle</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat09-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT09" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>10 — Demon Time Drip</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat10-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT10" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>11 — Street Runner</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat11-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT11" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>12 — Big Steppa Energy</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat12-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT12" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>13 — Choppa Symphony</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat13-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT13" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>14 — Blood Moon Trap</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat14-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT14" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>15 — Savage Vibes</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat15-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT15" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>16 — AMG Darkness</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat16-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT16" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>17 — Wrist Heavy</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat17-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT17" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>18 — Bassline Assassin</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat18-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT18" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>19 — Luxury Trap Mansion</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat19-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT19" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>20 — Hellcat Chase</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat20-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT20" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>21 — Billion Dollar Dreams</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat21-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT21" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>22 — Metro Nights</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat22-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT22" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>23 — Graveyard Shift</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat23-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT23" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>24 — 808 Nightmare</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat24-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT24" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>25 — Hustle & Revenge</h3>
+      <div class="meta">Price: $29.99 • Preview MP3</div>
+      <audio controls src="beats/beat25-preview.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn buy" href="STRIPE_LINK_BEAT25" target="_blank">Buy WAV/MP3 — $29.99</a>
+      </div>
+    </div>
+
+  </div>
+
+  <h2 style="margin-top:36px;color:var(--muted)">Free Beats (5)</h2>
+  <div class="grid" style="margin-bottom:30px">
+
+    <div class="card">
+      <h3>Free A — Chill Vibes</h3>
+      <div class="meta">Free • WAV + MP3</div>
+      <audio controls src="beats/beat26.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat26.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat26.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Free B — Dark Tunnel</h3>
+      <div class="meta">Free • WAV + MP3</div>
+      <audio controls src="beats/beat27.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat27.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat27.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Free C — Smooth Trap</h3>
+      <div class="meta">Free • WAV + MP3</div>
+      <audio controls src="beats/beat28.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat28.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat28.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Free D — ATL Nights</h3>
+      <div class="meta">Free • WAV + MP3</div>
+      <audio controls src="beats/beat29.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat29.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat29.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Free E — Hood Dreams</h3>
+      <div class="meta">Free • WAV + MP3</div>
+      <audio controls src="beats/beat30.mp3"></audio>
+      <div class="btn-row">
+        <a class="btn free" href="beats/beat30.mp3" download>Download MP3 (Free)</a>
+        <a class="btn free" href="beats/beat30.wav" download>Download WAV (Free)</a>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    © <span id="year"></span> DJ HOODDREAMZ BEATZ — All Rights Reserved
+    <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+  </footer>
+</div>
+
+</body>
+</html>
